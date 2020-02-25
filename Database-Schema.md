@@ -1,4 +1,4 @@
-# **`User Table`**
+## **`User Table`**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -13,7 +13,7 @@
 * index on session_token, unique: true
 
 
-**`Account Table`**
+## **`Account Table`**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -26,7 +26,7 @@
 
 * index on user_id, unique: true
 
-**`Transaction Table`**
+## **`Transaction Table`**
 
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|

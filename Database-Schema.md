@@ -36,3 +36,6 @@ Transaction Table
 | created_at         | datetime  | not null              |
 | updated_at         | datetime  | not null              |
 | transaction_amount | integer   | not null              |
+
+* index on payer_id
+* index on recipient_id

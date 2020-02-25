@@ -9,8 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on session_token, unique: true
+* index on `username`, unique: true
+* index on `session_token`, unique: true
 
 
 ## **`Account Table`**
@@ -24,7 +24,7 @@
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
-* index on user_id, unique: true
+* index on `user_id`, unique: true
 
 ## **`Transaction Table`**
 
@@ -37,5 +37,5 @@
 | updated_at         | datetime  | not null              |
 | transaction_amount | integer   | not null              |
 
-* index on payer_id
-* index on recipient_id
+* index on `payer_id`
+* index on `recipient_id`

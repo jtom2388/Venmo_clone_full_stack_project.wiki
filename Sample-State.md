@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     users: {
       1: {
@@ -60,4 +60,4 @@
     transactionForm: ["Text body cannot be blank"],
   },
   session: { currentUserId: 1 }
-}
+}```

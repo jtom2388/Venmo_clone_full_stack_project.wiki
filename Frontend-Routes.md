@@ -1,4 +1,4 @@
-Our components are organized as follows:
+```Our components are organized as follows:
 
 Root
 App
@@ -23,3 +23,4 @@ MyTransactionItem
 Incomplete payments
 /transactions/new
 transactionForm
+```

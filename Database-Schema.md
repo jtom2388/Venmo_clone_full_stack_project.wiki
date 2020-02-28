@@ -1,4 +1,4 @@
-## **`User Table`**
+## **`user_table`**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -13,7 +13,7 @@
 * index on **`session_token`**, unique: true
 
 
-## **`Account Table`**
+## **`account_table`**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -26,7 +26,7 @@
 
 * index on **`user_id`**, unique: true
 
-## **`Transaction Table`**
+## **`transaction_table`**
 
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
@@ -40,7 +40,7 @@
 * index on **`payer_id`**
 * index on **`recipient_id`**
 
-## **`Request Table`**
+## **`request_table`**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|

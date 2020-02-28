@@ -9,4 +9,8 @@
 `GET /api/transactions` - returns relevant transactions (filtered by data/params)
 `GET /api/transactions/:id` - returns transactions
 `POST /api/transactions` - creates transactions
+## `requests`
+`GET /api/transactions` - returns relevant requests (filtered by data/params)
+`GET /api/transactions/:id` - returns request
+`POST /api/transactions` - creates request
 ```

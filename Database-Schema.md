@@ -18,7 +18,7 @@
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
-| `account_number` | integer   | not null              |
+| `account_number` | integer   | not null, unique      |
 | `balance`        | float     | not null              |
 | `user_id`        | integer   | not null, foreign key |
 | `created_at`     | datetime  | not null              |

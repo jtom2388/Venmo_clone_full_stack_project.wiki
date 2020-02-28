@@ -39,3 +39,22 @@
 
 * index on **`payer_id`**
 * index on **`recipient_id`**
+
+## **`Request Table`**
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| requestor_id   | integer   | not null, foreign key |
+| requestee_id   | integer   | not null, foreign key |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
+| request_amount | integer   | not null              |
+
+## **`Friends Table`**
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| friend_id   | integer   | not null, foreign key |

@@ -36,20 +36,25 @@
 | `created_at`         | datetime  | not null              |
 | `updated_at`         | datetime  | not null              |
 | `transaction_amount` | integer   | not null              |
+| `body`               | string    | not null              |
 
 * index on **`payer_id`**
 * index on **`recipient_id`**
 
 ## **`request_table`**
 
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `requestor_id`   | integer   | not null, foreign key |
-| `requestee_id`   | integer   | not null, foreign key |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
-| `request_amount` | integer   | not null              |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `requestor_id`   | integer   | not null, foreign key, indexed |
+| `requestee_id`   | integer   | not null, foreign key, indexed |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+| `request_amount` | integer   | not null                       |
+| `body`           | string    | not null                       |
+
+* index on **`requestor_id`**
+* index on **`requestee_id`**
 
 ## **`Friends Table`**
 

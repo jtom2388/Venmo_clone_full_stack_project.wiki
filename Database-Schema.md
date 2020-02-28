@@ -53,8 +53,11 @@
 
 ## **`Friends Table`**
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `user_id`     | integer   | not null, foreign key |
-| `friend_id`   | integer   | not null, foreign key |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign key, indexed |
+| `friend_id`   | integer   | not null, foreign key, indexed |
+
+* index on **`user_id`**
+* index on **`friend_id`**

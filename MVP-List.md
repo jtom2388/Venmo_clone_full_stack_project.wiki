@@ -1,4 +1,7 @@
-1) User Auth
-2) User payments/transactions
-3) Search user
-4) Add User to "friends list"
+1) Hosting on Heroku
+2) User Auth
+3) User payments/transactions
+4) Search user
+5) Add User to "friends list"
+6) Request payment
+7) Production README

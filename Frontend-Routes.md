@@ -16,10 +16,12 @@ SessionForm
 /feed
 TransactionIndex
 TransactionItem
+Friends
 /users/:userId
 ProfileComponent
 MyTransactionIndex
 MyTransactionItem
+Friends
 Incomplete payments
 /transactions/new
 transactionForm

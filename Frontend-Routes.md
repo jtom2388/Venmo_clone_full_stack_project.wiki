@@ -1,20 +1,20 @@
 Our components are organized as follows:
 * `Root`
-        ◦ App
-            ▪ NavBar
-            ▪ Splash Page
-            ▪ Footer
+  ◦ App
+    ▪ NavBar
+    ▪ Splash Page
+    ▪ Footer
 
 `The following routes, defined in App, will render components between NavBar and Footer.`
 
 • `/`
-        ◦ Splash
+  ◦ Splash
 • `/login`
-        ◦ SessionForm
+  ◦ SessionForm
 • `/signup`
-        ◦ SessionForm
+  ◦ SessionForm
 • `/feed`
-        ◦ TransactionIndex
+  ◦ TransactionIndex
         ◦ TransactionItem
         ◦ Friends
 • `/users/:userId`

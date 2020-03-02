@@ -1,4 +1,4 @@
-1) Hosting on Heroku (
+1) Hosting on Heroku (3/13/20, 0.5 day)
 2) User Auth (3/5/20, 4 days)
    * User can sign up, login, and logout
    * User cannot use certain features while logged out(transactions)

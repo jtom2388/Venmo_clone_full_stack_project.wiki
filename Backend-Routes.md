@@ -7,10 +7,10 @@
 * `DELETE /api/session` - log out
 ## `transactions`
 * `GET /api/transactions` - returns relevant transactions (filtered by data/params)
-* `GET /api/transactions/:id` - returns transactions
+* `GET /api/transactions/:transId` - returns transactions
 * `POST /api/transactions` - creates transactions
 ## `requests`
 * `GET /api/requests` - returns relevant requests (filtered by data/params)
-* `GET /api/requests/:id` - returns request
+* `GET /api/requests/:reqId` - returns request
 * `POST /api/requests` - creates request
-* `DELETE /api/requests/:id` - deletes request
+* `DELETE /api/requests/:reqId` - deletes request

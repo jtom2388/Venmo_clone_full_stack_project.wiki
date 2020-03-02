@@ -25,4 +25,3 @@
         ◦ Incomplete payments
 • `transactionsnew`
         ◦ transactionForm
-```

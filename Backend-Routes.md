@@ -10,7 +10,7 @@
 * `GET /api/transactions/:id` - returns transactions
 * `POST /api/transactions` - creates transactions
 ## `requests`
-* `GET /api/transactions` - returns relevant requests (filtered by data/params)
-* `GET /api/transactions/:id` - returns request
-* `POST /api/transactions` - creates request
-* `DELETE /api/transactions/:id` - deletes request
+* `GET /api/requests` - returns relevant requests (filtered by data/params)
+* `GET /api/requests/:id` - returns request
+* `POST /api/requests` - creates request
+* `DELETE /api/requests/:id` - deletes request

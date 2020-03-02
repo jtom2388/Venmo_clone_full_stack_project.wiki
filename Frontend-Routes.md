@@ -9,19 +9,19 @@ Our components are organized as follows:
 
 • `/`
         ◦ Splash
-• /login
+• `/login`
         ◦ SessionForm
-• /signup
+• `/signup`
         ◦ SessionForm
-• /feed
+• `/feed`
         ◦ TransactionIndex
         ◦ TransactionItem
         ◦ Friends
-• /users/:userId
+• `/users/:userId`
         ◦ ProfileComponent
         ◦ MyTransactionIndex
         ◦ MyTransactionItem
         ◦ Friends
         ◦ Incomplete payments
-• transactionsnew
+• `transactionsnew`
         ◦ transactionForm

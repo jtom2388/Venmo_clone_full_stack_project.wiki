@@ -13,4 +13,4 @@
 * `GET /api/transactions` - returns relevant requests (filtered by data/params)
 * `GET /api/transactions/:id` - returns request
 * `POST /api/transactions` - creates request
-* `DELETE /api/transactions` - deletes request
+* `DELETE /api/transactions/:id` - deletes request

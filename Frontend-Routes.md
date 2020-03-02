@@ -1,4 +1,4 @@
-```Our components are organized as follows:
+Our components are organized as follows:
 
     • `Root`
         ◦ App
@@ -26,4 +26,3 @@
         ◦ Incomplete payments
     • transactionsnew
         ◦ transactionForm
-```

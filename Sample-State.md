@@ -18,15 +18,15 @@
     accounts: {
       2: {
         id: 2,
-        account_number: 
+        accountNumber: 
         balance: 5000
-        user_id: 2
+        userId: 2
       },
       1: {
         id: 1,
-        account_number: 
+        accountNumber: 
         balance: 8000
-        user_id: 1
+        userId: 1
       }
     },
     transactions: {
